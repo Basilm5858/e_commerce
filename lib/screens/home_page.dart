@@ -14,7 +14,7 @@ class HomePage extends StatelessWidget {
         title: const Text(
           "Shopping",
           style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
-        ),
+        ), //[okpojpo[jpojpoj]]
         centerTitle: true,
         backgroundColor: const Color(0xFF123B63),
         foregroundColor: Colors.white,
